@@ -29,5 +29,6 @@ His teacher wants the tempo (BPM) of each exercise logged, to see how far the sp
 
 ## 狀態 Status
 
-- 2026-12-15：專案開始。工具本身在 Muse 裡以 Space 形式製作（`drum-practice`），這個 repo 存專案文件、練習清單與參考資料。
-- 製作時參考了網上 rudiment 練習資料與 GitHub 上類似的開源專案（節拍器 / 練習記錄工具），只作設計參考，不抄 code。參考清單見 `references.md`（工具完成後補上）。
+- 2026-12-15：專案開始，工具同日完成。工具本身在 Muse 裡以 Space 形式存在（`drum-practice`），這個 repo 存專案文件、練習清單與參考資料。
+- 製作時參考了網上 rudiment 練習資料與 GitHub 上類似的開源專案（節拍器 / 練習記錄工具），只作設計參考，不抄 code。參考清單見 `references.md`。
+- 功能：六個練習（雙手 / 加腳）、節拍器從上次速度開始、±1/±5、滑桿、tap tempo、四分/八分/十六分細分、第一拍重音 + 拍點燈、一按記錄「乾淨 / 勉強」、每個練習的進步圖、補記與刪除、「給老師看」總覽（最佳乾淨速度、從多少推到多少、近 30 天進步）。紀錄存在伺服器端，從空白開始。
